@@ -1,0 +1,1 @@
+- Update _data/speakers.yml, _data/schedule.yml and _data/sessions.yml

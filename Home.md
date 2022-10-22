@@ -16,4 +16,6 @@ To install all development dependencies install [Bundler](http://bundler.io/).
 To start Jekyll run:  
 `jekyll serve -w` 
 
+Check out other sidebars for more details about the website 
+
 

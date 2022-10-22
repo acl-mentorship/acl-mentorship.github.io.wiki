@@ -24,4 +24,9 @@ Check out other sidebars for more details about the website
 - Post updates on twitter
 - Update video URL on website checkout [this wiki](https://github.com/acl-mentorship/acl-mentorship.github.io/wiki/How-to-update-youtube-video-on-website) 
 
+## Automatic Task
 
+- Slack bots: Reminder bot uses extracted data from the ACL Mentorship Calendar as triggers
+- Email: To send an email after signup for the mentorship program
+
+Check out the wiki for automation for details. 

@@ -1,6 +1,6 @@
 ## Update `_data/speakers.yml`, `_data/schedule.yml` and `_data/sessions.yml`
 
-1. First, You need to update the sessions id in `_data/speakers.yml`
+## 1. First, You need to update the sessions id in `_data/speakers.yml`
 
 ### Example:
 id: 8
@@ -14,7 +14,7 @@ rockstar: true
 social:  
     - {name: "site", link: "https://web.eecs.umich.edu/~mihalcea/"}  
 
-2. Update the sessions id in `_data/sessions.yml`
+## 2. Update the sessions id in `_data/sessions.yml`
 
 ### Example:  
 id: 001  
@@ -27,7 +27,7 @@ complexity: "Intermediate"
 presentation: "https://docs.google.com/document/d/1usDhvKUGjdeqMHG8EzMdembqd2M0GKtDQI6C032r5Ko/edit#heading=h.u0b64p4h2qnf"  (optional)  
 video: "//www.youtube.com/embed/jFWF0PX4Pcs"  
 
-3. Finally Update _data/schedule.yml (This will render on schedule tab of website)
+## 3. Finally Update _data/schedule.yml (This will render on schedule tab of website)
 
 ### Example:  
 

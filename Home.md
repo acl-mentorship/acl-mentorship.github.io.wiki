@@ -1,4 +1,6 @@
 ## Welcome to the acl-mentorship.github.io wiki!
 
+We are a mentorship network that helps and supports junior researchers in natural language processing (NLP). Our aim is to promote equal access to advice on NLP career choices, initiating research in NLP, etc. People from all over the world can apply.
+
 - The website is based on [jekyll](https://jekyllrb.com/)
 

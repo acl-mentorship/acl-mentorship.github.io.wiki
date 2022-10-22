@@ -18,4 +18,10 @@ To start Jekyll run:
 
 Check out other sidebars for more details about the website 
 
+## After each session 
+
+- Upload videos to youtube 
+- Post updates on twitter
+- Update video URL on website checkout [this wiki](https://github.com/acl-mentorship/acl-mentorship.github.io/wiki/How-to-update-youtube-video-on-website) 
+
 
